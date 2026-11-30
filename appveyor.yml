@@ -15,12 +15,12 @@ dotnet_csproj:
   file: '**\*.csproj'
 
 before_build:
-  - cd project
+  - cd src
   - nuget restore
 
 build:
   parallel: true
-  project: project/Snapper.slnx
+  project: src/Snapper.slnx
   publish_nuget: true
   publish_nuget_symbols: true
   use_snupkg_format: true

@@ -20,7 +20,7 @@ before_build:
 
 build:
   parallel: true
-  project: project/Snapper.sln
+  project: project/Snapper.slnx
   publish_nuget: true
   publish_nuget_symbols: true
   use_snupkg_format: true
